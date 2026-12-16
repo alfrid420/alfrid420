@@ -1,32 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
-  <!-- Background: vivid royal blue -->
-  <rect width="1200" height="420" fill="#3D3DFF"/>
-  <!-- White lower strip -->
-  <rect x="0" y="290" width="1200" height="130" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Monu Mishra — I build AI that actually works">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F1E4"/>
+      <stop offset="0.55" stop-color="#F4EEE3"/>
+      <stop offset="1" stop-color="#EFE3D2"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6A83B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F6A83B"/>
+      <stop offset="1" stop-color="#C8102E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6A83B" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#F6A83B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="480" rx="24"/></clipPath>
+  </defs>
 
-  <!-- Dark indigo name panel -->
-  <rect x="240" y="70" width="720" height="150" rx="18" fill="#2F2FA8" opacity="0.85"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="480" fill="url(#paper)"/>
 
-  <!-- Name with blinking cursor -->
-  <text x="600" y="132" text-anchor="middle" font-family="Courier New, monospace" font-size="62" font-weight="bold" letter-spacing="12" fill="#FFFFFF">MONU MISHRA</text>
-  <text x="878" y="132" font-family="Courier New, monospace" font-size="62" font-weight="bold" fill="#FFFFFF"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>_</text>
+    <!-- sketch paper grid -->
+    <g stroke="#B06A4A" stroke-width="1" opacity="0.14">
+      <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200 M0 320 H1200 M0 400 H1200"/>
+      <path d="M120 0 V480 M240 0 V480 M360 0 V480 M480 0 V480 M600 0 V480 M720 0 V480 M840 0 V480 M960 0 V480 M1080 0 V480"/>
+    </g>
 
-  <!-- Subtitle -->
-  <text x="600" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-style="italic" fill="#FFFFFF">AI/ML Engineering, RAG, LLMs &amp; Computer Vision.</text>
+    <!-- neural rings, right stage -->
+    <g transform="translate(965 205)">
+      <circle r="150" fill="url(#glow)" opacity="0.55">
+        <animate attributeName="opacity" values="0.35;0.65;0.35" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <g fill="none" stroke="#B06A4A" stroke-width="2" stroke-dasharray="7 9" opacity="0.85">
+        <circle r="132">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="46s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g fill="none" stroke="#1E2A2E" stroke-width="2.5" opacity="0.9">
+        <ellipse rx="118" ry="44">
+          <animateTransform attributeName="transform" type="rotate" values="-24;18;-24" dur="12s" repeatCount="indefinite"/>
+        </ellipse>
+        <ellipse rx="118" ry="44">
+          <animateTransform attributeName="transform" type="rotate" values="58;-38;58" dur="15s" repeatCount="indefinite"/>
+        </ellipse>
+        <ellipse rx="44" ry="118">
+          <animateTransform attributeName="transform" type="rotate" values="12;72;12" dur="18s" repeatCount="indefinite"/>
+        </ellipse>
+      </g>
+      <g stroke="#F6A83B" stroke-width="2" opacity="0.9">
+        <path d="M-88 -58 L0 0 L74 -82 M0 0 L96 46 M0 0 L-58 88 M-88 -58 L-58 88 M74 -82 L96 46"/>
+      </g>
+      <g fill="#1E2A2E">
+        <circle cx="-88" cy="-58" r="8"/><circle cx="74" cy="-82" r="8"/>
+        <circle cx="96" cy="46" r="8"/><circle cx="-58" cy="88" r="8"/>
+      </g>
+      <circle r="17" fill="#C8102E">
+        <animate attributeName="r" values="15;20;15" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="7" fill="#F6A83B"/>
+      <!-- orbiting sparks -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+        <circle cx="132" cy="0" r="6" fill="#F6A83B"/>
+        <circle cx="-132" cy="0" r="4" fill="#C8102E"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+        <circle cx="0" cy="-104" r="5" fill="#1E2A2E"/>
+        <circle cx="0" cy="104" r="5" fill="#F6A83B"/>
+      </g>
+    </g>
 
-  <!-- Animated waves: periwinkle layer -->
-  <g>
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="-300 0" dur="8s" repeatCount="indefinite"/>
-    <path fill="#7A7AFF" d="M0,270 q75,-25 150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 L2400,420 L0,420 Z"/>
+    <!-- floating particles -->
+    <g fill="#F6A83B">
+      <circle cx="90" cy="392" r="4"><animate attributeName="cy" values="392;352;392" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;1;0.2" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="210" cy="88" r="3"><animate attributeName="cy" values="88;58;88" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="690" cy="392" r="4"><animate attributeName="cy" values="392;346;392" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;1;0.2" dur="7s" repeatCount="indefinite"/></circle>
+      <circle cx="760" cy="76" r="3" fill="#C8102E"><animate attributeName="cy" values="76;46;76" dur="5.5s" repeatCount="indefinite"/></circle>
+      <circle cx="430" cy="410" r="3"><animate attributeName="cy" values="410;372;410" dur="6.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- eyebrow -->
+    <text x="72" y="86" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#C8102E">OPEN TO AI/ML ROLES · INDIA</text>
+    <circle cx="52" cy="79" r="7" fill="#F6A83B">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- name -->
+    <text x="66" y="178" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="96" font-weight="900" letter-spacing="-2" fill="#1E2A2E">MONU</text>
+    <text x="66" y="268" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="96" font-weight="900" letter-spacing="-2" fill="none" stroke="#B06A4A" stroke-width="2.5">MISHRA</text>
+    <rect x="72" y="288" width="300" height="9" rx="4.5" fill="#F6A83B">
+      <animate attributeName="width" values="120;430;300" dur="3.2s" fill="freeze"/>
+    </rect>
+
+    <!-- headline -->
+    <text x="72" y="348" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" fill="#1E2A2E">I build AI that <tspan fill="#C8102E">actually works.</tspan></text>
+
+    <!-- rotating role lines -->
+    <g font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#5A4A3A">
+      <text x="72" y="396" opacity="0">&gt; RAG systems · LLMs · LangChain
+        <animate attributeName="opacity" values="0;1;1;0;0;0" keyTimes="0;0.06;0.28;0.34;0.94;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="72" y="396" opacity="0">&gt; Computer vision · TensorFlow · Grad-CAM
+        <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.32;0.38;0.44;0.60;0.66;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="72" y="396" opacity="0">&gt; Built, not copied. Measured honestly.
+        <animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;0.64;0.70;0.76;0.94;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <rect x="72" y="408" width="14" height="24" fill="#C8102E">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- amber rail -->
+    <path d="M0 452 H1200" stroke="#1E2A2E" stroke-width="2" opacity="0.25"/>
+    <path d="M0 452 H1200" stroke="url(#amber)" stroke-width="6" stroke-linecap="round" stroke-dasharray="1200" stroke-dashoffset="1200">
+      <animate attributeName="stroke-dashoffset" values="1200;0" dur="2.8s" fill="freeze"/>
+    </path>
+    <g fill="#F6A83B">
+      <circle cx="180" cy="452" r="7"/><circle cx="480" cy="452" r="7"/>
+      <circle cx="780" cy="452" r="7"/><circle cx="1060" cy="452" r="7" fill="#C8102E"/>
+    </g>
+
+    <!-- dark finale strip -->
+    <rect x="0" y="464" width="1200" height="16" fill="#0B1220"/>
   </g>
-  <!-- Animated waves: pale lavender layer -->
-  <g>
-    <animateTransform attributeName="transform" type="translate" from="-300 0" to="0 0" dur="11s" repeatCount="indefinite"/>
-    <path fill="#C8C8F8" opacity="0.85" d="M0,285 q75,-20 150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 L2400,420 L0,420 Z"/>
-  </g>
-
-  <!-- Greeting -->
-  <text x="60" y="368" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#9E9E9E">Hi there! 👋 How are you doing?</text>
-  <!-- Thin rule -->
-  <line x1="60" y1="392" x2="1140" y2="392" stroke="#D0D0D0" stroke-width="2"/>
+  <rect width="1200" height="480" rx="24" fill="none" stroke="#1E2A2E" stroke-width="3"/>
 </svg>
