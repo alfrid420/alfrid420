@@ -93,7 +93,7 @@ End-to-end pipeline on 100K orders: SQL analysis, Prophet forecasting, Streamlit
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alfrid420&show_icons=true&include_all_commits=true&count_private=true&bg_color=F4EEE3&title_color=C8102E&text_color=1E2A2E&icon_color=F6A83B&border_color=B06A4A" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alfrid420&show_icons=true&bg_color=F4EEE3&title_color=C8102E&text_color=1E2A2E&icon_color=F6A83B&border_color=B06A4A" alt="GitHub stats"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfrid420&layout=compact&langs_count=8&bg_color=F4EEE3&title_color=C8102E&text_color=1E2A2E&border_color=B06A4A" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com/?user=alfrid420&background=F4EEE3&ring=C8102E&fire=F6A83B&currStreakLabel=C8102E&sideLabels=1E2A2E&currStreakNum=1E2A2E&sideNums=1E2A2E&dates=5A4A3A&border=B06A4A" alt="Contribution streak"/>
